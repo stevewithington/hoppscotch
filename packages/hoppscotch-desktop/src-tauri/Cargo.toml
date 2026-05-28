@@ -34,7 +34,7 @@ tauri-plugin-relay = { git = "https://github.com/CuriousCorrelation/tauri-plugin
 axum = "0.8.1"
 tower-http = { version = "0.6.2", features = ["cors"] }
 random-port = "0.1.1"
-tokio = "1.43.0"
+tokio = "1.43.1"
 tauri-plugin-process = "2.2.0"
 file-rotate = "0.8.0"
 dirs = "6.0.0"
